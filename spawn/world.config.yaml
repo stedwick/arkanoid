@@ -1,0 +1,5 @@
+name: "Philokanoid '98"
+description: "Faithful browser rebuild of a 1998 DOS brick-breaker arcade game with original pixel art, power-up capsules, and retro synth sound."
+cover: cdn/value.16335147f819b3039e9b4d92b918e680363f5702a3b1284db6680357fef5b3d8.png
+engine:
+  core: 2
