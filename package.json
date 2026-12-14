@@ -1,13 +1,19 @@
 {
-  "name": "arkanoid",
+  "name": "philokanoid",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "PORTLESS_TLD=dev portless run vite",
-    "build": "tsc --noEmit && vite build --base=./",
-    "test": "bun test"
+    "dev": "sh -c 'command -v portless >/dev/null 2>&1 && PORTLESS_TLD=dev portless run vite || vite'",
+    "build": "tsc --noEmit && vite build",
+    "build:crazygames": "tsc --noEmit && vite build --mode crazygames",
+    "package": "node scripts/package.mjs",
+    "test": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "three": "^0.184.0"
   },
   "devDependencies": {
+    "@types/three": "^0.184.0",
     "typescript": "^7.0.2",
     "vite": "^8.3.8"
   }
